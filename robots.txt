@@ -13,5 +13,3 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
-
-Sitemap: /llms.txt
